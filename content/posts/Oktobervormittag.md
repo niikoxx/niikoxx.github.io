@@ -1,7 +1,7 @@
 +++
 date = '2026-10-29T18:56:10+01:00'
 draft = false
-title = 'Oktobervormittag'
+title = 'oktobervormittag'
 +++
 
 

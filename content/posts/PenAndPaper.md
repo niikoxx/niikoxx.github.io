@@ -1,7 +1,7 @@
 +++
 date = '2026-10-26T09:13:05+01:00'
 draft = false
-title = 'PenAndPaper'
+title = 'penAndPaper'
 +++
 
 
