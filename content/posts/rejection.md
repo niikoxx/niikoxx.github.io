@@ -1,7 +1,7 @@
 +++
 date = '2026-12-11T12:59:26+01:00'
 draft = false
-title = 'Human'
+title = 'rejection'
 +++
 
 
@@ -12,9 +12,9 @@ Live will change the more I give people permittion to feel me and therefore enab
 
 I belive in this.
 
-It´ll be a process. The biggest challange of my live. Always present.
+It´ll be a process. Always present. No finish line. No final answer. A work in progess - forever. The biggest challange I will always face. 
 
 It is about letting go or overcoming what I fear the most: being seen for who I truly am.
 
-Dangerous stuff, isn´t it?
+This is dangerous, don´t you think?
 
