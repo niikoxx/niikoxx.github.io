@@ -12,7 +12,7 @@ Live will change the more I give people permittion to feel me and therefore enab
 
 I belive in this.
 
-It´ll be a process. Always present. No finish line. No final answer. A work in progess - forever. The biggest challange I will always face. 
+It´ll be a process. Always present. No finish line. No final answer. A work in progess - forever. The biggest challange I will always face.
 
 It is about letting go or overcoming what I fear the most: being seen for who I truly am.
 
