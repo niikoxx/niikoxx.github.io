@@ -1,5 +1,5 @@
 baseURL = 'https://niikoxx.github.io/'
 locale = 'de'
-title = 'feel my pain'
+title = 'you feel me?'
 theme = 'paper'
 publishDir = 'docs'
